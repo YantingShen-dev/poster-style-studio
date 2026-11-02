@@ -1,6 +1,6 @@
 # poster-style-studio · Poster Style Studio
 
-[中文](README.md) | [English](README.en.md)
+[English](README.md) | [简体中文](README.zh-CN.md)
 
 **Give it a poster you like. Get a real web workbench that stays editable, saves complete projects, and can be handed to another collaborator.**
 
@@ -10,12 +10,12 @@ This Skill helps an Agent analyze the visual language of a reference poster, con
 
 ## Three styles, one editor foundation
 
-These workbenches were previously built with the Skill. They illustrate visual directions; they do not imply that the latest semantic editing-unit design has been backported to those older projects. The repository includes showcase screenshots only, not full event projects or source assets.
+These three workbenches show how different visual styles can share one editor foundation while keeping their own useful controls. The repository includes showcase screenshots, not the complete event projects or source assets.
 
 | CoDay · Geometric | Herstory · Halftone | Practice Sharing · Pixel |
 | --- | --- | --- |
 | <img src="docs/images/coday-geometric-workbench.png" alt="CoDay geometric poster workbench" width="380"> | <img src="docs/images/herstory-halftone-workbench.png" alt="Herstory halftone poster workbench" width="380"> | <img src="docs/images/pixel-workbench.png" alt="Pixel poster workbench" width="380"> |
-| Reusable vector blocks whose colors and structures can be recombined. | Halftone and circuit forms retain dedicated parameters and layers, with room for animation. | Pixel lettering, windows, and character stickers live in the same project model. |
+| Geometric blocks are reusable vector stickers. Rearrange circles, arches, and cutouts, change their colors, and build new layouts without retracing the reference. | The halftone subject and circuit details remain editable. Adjust dot size, spacing, contrast, color, and breathing motion while keeping the same visual language. | Pixel lettering, retro desktop windows, and character stickers share one project. Use a window as a content-ready component to update event details while preserving its familiar frame. |
 
 The editor still provides general selection, transforms, layers, pen paths, text, fills, strokes, and effects:
 
@@ -51,7 +51,7 @@ The same magenta, black, and white palette, portrait halftone, circuitry, and co
 | --- | --- |
 | <img src="docs/images/case-pixel-reference.jpg" alt="Pixel meetup portrait poster" width="300"> | <img src="docs/images/case-pixel-landscape.jpg" alt="Pixel meetup 16:9 venue screen" width="560"> |
 
-Windows, terminals, characters, and pixel headlines can be rearranged separately. Older workbenches represented each window with multiple layers; the current workflow first decides whether it should instead be a content-editable component. In landscape format, information hierarchy, overlap, and character movement can all be reorganized.
+Windows, terminals, characters, and pixel headlines can be rearranged separately. When the frame and copy are normally reused together, the window becomes a content-editable component; its internal layers remain available for detailed work. In landscape format, information hierarchy, overlap, and character movement can all be reorganized.
 
 Together these cases demonstrate four kinds of control:
 

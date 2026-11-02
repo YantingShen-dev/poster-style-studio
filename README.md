@@ -1,101 +1,97 @@
-# poster-style-studio · 海报风格工作台
+# poster-style-studio · Poster Style Studio
 
-[中文](README.md) | [English](README.en.md)
+[English](README.md) | [简体中文](README.zh-CN.md)
 
-**给一张喜欢的海报参考图，生成一个真正可编辑、可保存工程、可交给伙伴接力创作的网页工作台。**
+**Give it a poster you like. Get a real web workbench that stays editable, saves complete projects, and can be handed to another collaborator.**
 
-这个 Skill 帮助 Agent 分析参考图的视觉语言，和用户确认会影响重建方式的选择，再在用户指定的本地目录生成专属 `index.html`、初始 `.posterproj` 工程、预览和可静态部署的 `site/`。它会先判断用户应以什么单位编辑关键风格要素，再选用普通贴纸、带实例参数的特殊贴纸、带填字槽位的组件或实时可调的生成纹样。不同风格共享同一套编辑底座。
+This Skill helps an Agent analyze the visual language of a reference poster, confirm choices that affect reconstruction, and generate a dedicated `index.html`, an initial `.posterproj`, a preview, and a deployable `site/` directory at the location chosen by the user. It first decides the right editing unit for each key style feature, then uses ordinary stickers, per-instance parametric stickers, content-editable components, or live generative patterns. Every style shares the same editor foundation.
 
-![CoDay 几何海报工作台](docs/images/coday-geometric-workbench.png)
+![CoDay geometric poster workbench](docs/images/coday-geometric-workbench.png)
 
-## 三种风格，同一套编辑底座
+## Three styles, one editor foundation
 
-下图展示此前由本 Skill 构建的工作台界面；它们是视觉方向示例，不代表新版编辑单位设计已回填到这些旧工程。仓库只收录展示截图，不包含这些活动的完整工程与素材。
+These three workbenches show how different visual styles can share one editor foundation while keeping their own useful controls. The repository includes showcase screenshots, not the complete event projects or source assets.
 
-| CoDay · 几何海报工作台 | Herstory · 网点海报工作台 | 实战分享 · 像素海报工作台 |
+| CoDay · Geometric | Herstory · Halftone | Practice Sharing · Pixel |
 | --- | --- | --- |
-| <img src="docs/images/coday-geometric-workbench.png" alt="CoDay 几何海报工作台" width="380"> | <img src="docs/images/herstory-halftone-workbench.png" alt="Herstory 网点海报工作台" width="380"> | <img src="docs/images/pixel-workbench.png" alt="实战分享像素海报工作台" width="380"> |
-| 拼块作为可重复添加的矢量贴纸，颜色与结构可重新组合。 | 点阵与线路图形保留专属参数和图层，支持动效扩展。 | 像素字形、窗口和人物贴纸进入同一工程模型。 |
+| <img src="docs/images/coday-geometric-workbench.png" alt="CoDay geometric poster workbench" width="380"> | <img src="docs/images/herstory-halftone-workbench.png" alt="Herstory halftone poster workbench" width="380"> | <img src="docs/images/pixel-workbench.png" alt="Pixel poster workbench" width="380"> |
+| Geometric blocks are reusable vector stickers. Rearrange circles, arches, and cutouts, change their colors, and build new layouts without retracing the reference. | The halftone subject and circuit details remain editable. Adjust dot size, spacing, contrast, color, and breathing motion while keeping the same visual language. | Pixel lettering, retro desktop windows, and character stickers share one project. Use a window as a content-ready component to update event details while preserving its familiar frame. |
 
-编辑器仍保留通用的选择、变换、图层、钢笔、文字、填充、描边与效果属性：
+The editor still provides general selection, transforms, layers, pen paths, text, fills, strokes, and effects:
 
-![对象属性和多色渐变编辑](docs/images/editor-controls.png)
+![Object properties and multi-stop gradients](docs/images/editor-controls.png)
 
-## 从一张参考图，扩展成一套系列物料
+## From one reference to a complete family of materials
 
-工作台的价值不只在于复刻一张海报，而是把配色、字形、纹理、构图关系和专属图形拆成可继续编辑、重新组合的对象。下面是使用对应风格工作台完成的实际衍生案例：内容、人物和画幅都可以变化，但视觉语言仍保持统一。
+The workbench is not limited to reproducing a single poster. It turns palette, lettering, texture, composition, and signature graphics into editable, recombinable objects. In these real derivatives, content, people, and aspect ratio change while the visual language remains coherent.
 
-### CoDay：几何拼块跨画幅重组
+### CoDay: geometric blocks across aspect ratios
 
-| 竖版主视觉 | 16:9 横版衍生 |
+| Portrait key visual | 16:9 landscape derivative |
 | --- | --- |
-| <img src="docs/images/case-coday-reference.jpg" alt="CoDay 竖版几何主视觉" width="300"> | <img src="docs/images/case-coday-landscape.jpg" alt="CoDay 16:9 横版衍生视觉" width="560"> |
+| <img src="docs/images/case-coday-reference.jpg" alt="CoDay portrait geometric key visual" width="300"> | <img src="docs/images/case-coday-landscape.jpg" alt="CoDay 16:9 landscape derivative" width="560"> |
 
-圆形、拱形、缺口和拼块被保留为可重组的视觉单元。横版不是把竖版简单裁切，而是重新安排标题与图形重心，同时延续黄、红、蓝、黑的配色和纸张颗粒感。
+Circles, arches, cutouts, and blocks remain recombinable units. The landscape version is a new composition rather than a crop, preserving the palette and paper grain while redistributing the title and graphic weight.
 
-### Herstory：从活动海报扩展到完整品牌物料
+### Herstory: from one event poster to a complete identity system
 
-| 风格起点 | 系列活动海报 |
+| Style starting point | Event-poster series |
 | --- | --- |
-| <img src="docs/images/case-herstory-reference.jpg" alt="Herstory 网点风格起点" width="300"> | <img src="docs/images/case-herstory-poster-series.jpg" alt="Herstory 系列活动海报" width="520"> |
+| <img src="docs/images/case-herstory-reference.jpg" alt="Herstory halftone style starting point" width="300"> | <img src="docs/images/case-herstory-poster-series.jpg" alt="Herstory event-poster series" width="520"> |
 
-| 品牌页面、证书与大型活动物料 | 参会证件正反面与角色变体 |
+| Brand page, certificate, and large-format graphics | Front/back badges and role variants |
 | --- | --- |
-| <img src="docs/images/case-herstory-brand-system.jpg" alt="Herstory 品牌页面证书和活动物料" width="520"> | <img src="docs/images/case-herstory-badges.jpg" alt="Herstory 参会证件正反面" width="520"> |
+| <img src="docs/images/case-herstory-brand-system.jpg" alt="Herstory brand page, certificate, and event graphics" width="520"> | <img src="docs/images/case-herstory-badges.jpg" alt="Herstory front and back event badges" width="520"> |
 
-同一套洋红、黑、白配色，人物网点、线路和代码符号可以随着嘉宾、主题与载体重新生成和排布。案例覆盖系列分享海报、网站页面、活动主视觉、证书以及选手／主办方证件，展示的不是单张模板，而是一套可以持续生长的视觉系统。
+The same magenta, black, and white palette, portrait halftone, circuitry, and code marks can be regenerated and rearranged for different guests, topics, and formats. These examples cover talk posters, a web page, a key visual, a certificate, and participant/organizer badges. This is a visual system that can keep growing, not a single locked template.
 
-### 像素分享会：从竖版招募海报到横版会场屏幕
+### Pixel meetup: from portrait poster to venue screen
 
-| 竖版海报 | 16:9 会场屏幕衍生 |
+| Portrait poster | 16:9 venue-screen derivative |
 | --- | --- |
-| <img src="docs/images/case-pixel-reference.jpg" alt="像素分享会竖版海报" width="300"> | <img src="docs/images/case-pixel-landscape.jpg" alt="像素分享会 16:9 横版会场屏幕" width="560"> |
+| <img src="docs/images/case-pixel-reference.jpg" alt="Pixel meetup portrait poster" width="300"> | <img src="docs/images/case-pixel-landscape.jpg" alt="Pixel meetup 16:9 venue screen" width="560"> |
 
-窗口、终端、人物与像素标题可分别参与重排。旧工作台中的窗口由多个图层组成；新的生成流程会优先判断它是否应作为可直接填字的整体组件。换成横向屏幕后，信息层级、窗口遮挡关系和人物动线能够重新组织。
+Windows, terminals, characters, and pixel headlines can be rearranged separately. When the frame and copy are normally reused together, the window becomes a content-editable component; its internal layers remain available for detailed work. In landscape format, information hierarchy, overlap, and character movement can all be reorganized.
 
-这些案例体现了工作台的四类可控能力：
+Together these cases demonstrate four kinds of control:
 
-- **风格可控**：统一配色、纹理、网点、像素或几何语言。
-- **内容可换**：替换标题、嘉宾、活动信息和图片，不必从头重做视觉体系。
-- **版式可重组**：同一套对象适配竖版海报、横版屏幕、证件和大型物料。
-- **工程可接力**：通过 `.posterproj` 保存对象、图层和参数，交给伙伴继续编辑。
+- **Style control:** keep a coherent palette, texture, halftone, pixel, or geometric language.
+- **Content replacement:** change titles, guests, event details, and images without rebuilding the visual system.
+- **Layout recomposition:** adapt the same objects to portrait posters, landscape screens, badges, and large-format materials.
+- **Project handoff:** preserve objects, layers, and parameters in `.posterproj` so another collaborator can continue editing.
 
-## 安装
+## Installation
 
-需要能读取本地图片和文件、执行 Python 3.10+ 与 Node.js 18+ 的 Agent。生成的网页只需要现代桌面浏览器，离线可用。
-
-把整个仓库克隆到 Codex 的 Skill 目录：
+The Agent needs local image/file access, Python 3.10+, and Node.js 18+. Generated workbenches need only a modern desktop browser and work offline.
 
 ```sh
 git clone https://github.com/YantingShen-dev/poster-style-studio.git ~/.codex/skills/poster-style-studio
 ```
 
-Windows PowerShell 也可使用：
+On Windows PowerShell:
 
 ```powershell
 git clone https://github.com/YantingShen-dev/poster-style-studio.git "$env:USERPROFILE\.codex\skills\poster-style-studio"
 ```
 
-请保留 `SKILL.md`、`assets/`、`references/` 和 `scripts/` 的相对位置。安装后给 Agent 一张参考海报，并输入：
+Keep the relative locations of `SKILL.md`, `assets/`, `references/`, and `scripts/`. Then give the Agent a reference poster and prompt:
 
-> 使用 $poster-style-studio 把这张海报做成可编辑的网页工作台。请先确认保存目录，再生成网页、初始工程和预览。
+> Use $poster-style-studio to turn this poster into an editable web workbench. Confirm the save location first, then generate the web page, initial project, and preview.
 
-## 工作流程
+## Workflow
 
-1. **读图与沟通**：识别主要风格结构及协作者的日常改稿动作，决定贴纸、组件或生成系统的编辑单位；在专属重建前询问真正影响实现的选择。
-2. **生成专属工作台**：以 `assets/editor/` 为底座，将风格对象、参数和贴纸写入统一工程模型，输出可打开的网页。
-3. **编辑与接力**：在网页中管理图层、绘制路径、修改文字与效果；保存 `.posterproj`，由伙伴打开工程继续创作。
-4. **导出与部署**：导出 PNG、JPG、SVG 或浏览器打印 PDF；`site/index.html` 可上传静态托管。静态网页不提供实时多人同步，协作通过工程文件接力。
+1. **Read and discuss:** identify the main style structures and common future edits; choose stickers, components, or a generative system as editing units; ask only about choices that change implementation.
+2. **Generate the dedicated workbench:** use `assets/editor/` as the foundation and place style objects, parameters, and stickers in the shared project model.
+3. **Edit and hand off:** manage layers, draw paths, edit text and effects, save a `.posterproj`, and let another collaborator reopen it.
+4. **Export and deploy:** export PNG, JPG, SVG, or browser-printed PDF; upload `site/index.html` to static hosting. Static hosting is not real-time multiplayer editing, so collaboration still uses project files.
 
-工作台的基础操作包括图层嵌套与蒙版、画布缩放与对齐、路径节点、图片裁切、纯色／多节点渐变／图案填充、描边、投影、发光及常用混合模式。贴纸以缩略图卡片显示并插入可编辑副本。锁定或标记为 `hitTest:false` 的装饰覆盖层不会拦截下方对象的画布选择。
+The foundation includes nested layers and masks, canvas zoom and alignment, editable path nodes, image cropping, solid/multi-stop gradient/pattern fills, strokes, shadows, glows, and common blend modes. Stickers appear as thumbnail cards and insert editable copies. Locked decorative overlays or objects marked `hitTest:false` do not block editable objects below them.
 
-## 用 Codex 实时指挥设计
+## Direct the design live with Codex
 
-生成的工作台附带 `live_design.cjs`。在本机运行 `node live_design.cjs serve /absolute/path/to/workbench`，打开命令显示的网址，即可让 Codex 通过本地指令读取当前工程、修改对象与风格参数、调整画布并看到页面立即更新。所有修改仍进入工作台的撤销历史；人工和 Codex 可以接续编辑。网页本身不内置 Agent，关闭本地服务后照常离线使用或静态部署。详细命令见 [实时设计接口](references/live-design.md)。
+Generated workbenches include `live_design.cjs`. Run `node live_design.cjs serve /absolute/path/to/workbench`, open the URL it prints, and Codex can inspect the current project, edit objects and style parameters, change the canvas, and show the result immediately. Changes enter the editor's undo history, so a person and Codex can take turns editing. The page itself does not embed an Agent and continues to work offline or on static hosting after the service stops. See [Live design interface](references/live-design.en.md).
 
-## 本地构建与验证
-
-从仓库根目录运行：
+## Local build and validation
 
 ```sh
 python scripts/build_editor.py --output /absolute/path/my-editor
@@ -103,10 +99,10 @@ node --test tests/*.test.cjs
 python scripts/check_package.py
 ```
 
-`--output` 必须是空目录。上面第一条命令只生成空白底座；处理参考图时还需建立已初始化的工程，并用 `--project /absolute/path/initial.posterproj` 构建。专属生成器修改后可用 `--source /absolute/path/source` 指定源码。详见 [SKILL.md](SKILL.md) 与 [工程格式](references/project-format.md)。
+`--output` must be empty. That first command creates only the blank foundation. A reference task must also create an initialized project and build with `--project /absolute/path/initial.posterproj`. Package customized source with `--source /absolute/path/source`. See [SKILL.en.md](SKILL.en.md) and [Project format](references/project-format.en.md).
 
-## 边界与许可
+## Boundaries and license
 
-任意参考位图不会自动变成精确矢量；复杂纹理可以保留为内嵌位图。字体跨设备接力时需要检查是否可用或内嵌。SVG 中嵌入的图片仍是位图；PDF 输出依赖浏览器打印。
+A reference bitmap does not automatically become exact vector geometry; complex textures may remain embedded bitmaps. Cross-device handoff must verify that fonts are available or embedded. Images embedded in SVG remain raster. PDF export relies on browser printing.
 
-代码以 [MIT License](LICENSE) 开源。示例截图用于展示工作台界面，不随 Skill 作为海报模板或项目工程分发。
+Code is released under the [MIT License](LICENSE). Showcase screenshots demonstrate workbench interfaces; they are not distributed as poster templates or complete project files.
